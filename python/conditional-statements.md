@@ -1,5 +1,5 @@
 Q.1. What are conditional statements in Python?
-Ans : Conditional statements are used to execute different blocks of code based on specific conditions.
+Ans : Conditional statements are  different blocks of code  execute  based on specific conditions.
 
 types:
 a) if-else
