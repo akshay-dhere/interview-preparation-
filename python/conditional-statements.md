@@ -37,3 +37,7 @@ Ans :- and: Returns True when all conditions are True.
 
 Q.9. What is short-circuit evaluation?
 Ans : Short-circuit evaluation means Python stops checking further conditions when the final result is already determined.
+
+Q.10. What is the difference between multiple if statements and an if-elif chain?
+Ans :- Multiple if: Every condition is checked independently.
+     - if-elif chain: Once a condition becomes True, the remaining conditions are skipped.
